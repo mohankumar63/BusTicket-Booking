@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MJ Travels - Your Travel Partner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-top">
+                <div class="logo">
+                    <div class="logo-icon">🚌</div>
+                    <div>
+                        <h1>MJ Travels</h1>
+                        <div class="tagline">Your Trusted Travel Partner</div>
+                    </div>
+                </div>
+                <div style="text-align: right; color: #64748b;">
+                    <div><strong>24/7 Support</strong></div>
+                    <div>📞 +91 6300761837</div>
+                </div>
+            </div>
+            
+            <div class="nav-menu">
+                <div class="nav-item active" data-page="home">
+                    <span>🏠</span>
+                    <span>Home</span>
+                </div>
+                <div class="nav-item" data-page="booking">
+                    <span>🎫</span>
+                    <span>Book Tickets</span>
+                </div>
+                <div class="nav-item" data-page="track">
+                    <span>📍</span>
+                    <span>Track Bus</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <!-- Home Page -->
+            <div class="page active" id="home">
+                <div class="hero-section">
+                    <h1 class="hero-title">Welcome to MJ Bus Services</h1>
+                    <p class="hero-subtitle">Experience comfortable, reliable, and affordable bus travel across India</p>
+                    <div class="floating-elements">
+                        <div class="floating-bus">🚌</div>
+                        <div class="floating-ticket">🎫</div>
+                        <div class="floating-location">📍</div>
+                    </div>
+                </div>
+
+                <div class="feature-cards">
+                    <div class="feature-card" data-page="booking">
+                        <div class="feature-icon">🎫</div>
+                        <h3>Easy Booking</h3>
+                        <p>Book your tickets in just a few clicks with our simple booking system.</p>
+                        <div class="card-glow"></div>
+                    </div>
+                    <div class="feature-card" data-page="track">
+                        <div class="feature-icon">📍</div>
+                        <h3>Live Tracking</h3>
+                        <p>Track your bus location in real-time with accurate arrival updates.</p>
+                        <div class="card-glow"></div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🛡️</div>
+                        <h3>Safe Travel</h3>
+                        <p>Travel with confidence on our well-maintained buses with experienced drivers.</p>
+                        <div class="card-glow"></div>
+                    </div>
+                </div>
+
+                <div class="cta-section">
+                    <button class="btn btn-primary" data-page="booking">
+                        <span class="btn-text">🚌 Book Your Journey</span>
+                        <div class="btn-ripple"></div>
+                    </button>
+                    <button class="btn btn-secondary" data-page="track">
+                        <span class="btn-text">📱 Track Your Bus</span>
+                        <div class="btn-ripple"></div>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Track Page -->
+            <div class="page" id="track">
+                <h2 class="page-title">Track Your Bus</h2>
+                
+                <div class="track-form-container">
+                    <h3>Enter Tracking Details</h3>
+                    <div class="form-wrapper">
+                        <div class="input-wrapper">
+                            <input type="text" id="ticketId" placeholder="Enter Ticket ID (e.g., MJ-2024-123456)">
+                            <div class="input-focus-line"></div>
+                        </div>
+                        <div class="input-wrapper">
+                            <input type="text" id="mobileNumber" placeholder="Enter Mobile Number">
+                            <div class="input-focus-line"></div>
+                        </div>
+                        <button class="btn btn-primary" id="trackBtn">
+                            <span class="btn-text">🔍 Track Bus</span>
+                            <div class="btn-ripple"></div>
+                        </button>
+                    </div>
+                    <div class="message" id="trackMessage"></div>
+                </div>
+
+                <div class="tracking-result" id="trackingResult">
+                    <div class="bus-location">🚌</div>
+                    <h3>Bus Found - On Route</h3>
+                    <div class="tracking-grid">
+                        <div class="tracking-card">
+                            <h4>📍 Current Location</h4>
+                            <p>Highway Junction<br>Mumbai-Pune Route</p>
+                        </div>
+                        <div class="tracking-card">
+                            <h4>⏰ ETA</h4>
+                            <p>2:30 PM<br>(45 minutes)</p>
+                        </div>
+                        <div class="tracking-card">
+                            <h4>🚏 Next Stop</h4>
+                            <p>Lonavala<br>Bus Station</p>
+                        </div>
+                        <div class="tracking-card">
+                            <h4>✅ Status</h4>
+                            <p class="status-on-time">On Time</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Booking Page -->
+            <div class="page" id="booking">
+                <div id="searchSection">
+                    <h2 class="page-title">Plan Your Journey</h2>
+                    <div class="search-form">
+                        <div class="input-group">
+                            <label>From</label>
+                            <select id="fromCity">
+                                <option value="">Select City</option>
+                                <option value="mumbai">Mumbai</option>
+                                <option value="pune">Pune</option>
+                                <option value="bangalore">Bangalore</option>
+                                <option value="chennai">Chennai</option>
+                                <option value="hyderabad">Hyderabad</option>
+                                <option value="kurnool">Kurnool</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>To</label>
+                            <select id="toCity">
+                                <option value="">Select City</option>
+                                <option value="mumbai">Mumbai</option>
+                                <option value="pune">Pune</option>
+                                <option value="bangalore">Bangalore</option>
+                                <option value="chennai">Chennai</option>
+                                <option value="hyderabad">Hyderabad</option>
+                                <option value="kurnool">Kurnool</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>Date</label>
+                            <input type="date" id="travelDate">
+                        </div>
+                        <div class="input-group">
+                            <label>Passengers</label>
+                            <select id="passengerCount">
+                                <option value="1">1 Passenger</option>
+                                <option value="2">2 Passengers</option>
+                                <option value="3">3 Passengers</option>
+                                <option value="4">4 Passengers</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="search-button-container">
+                        <button class="btn btn-primary" id="searchBtn">
+                            <span class="btn-text">🔍 Search Buses</span>
+                            <div class="btn-ripple"></div>
+                        </button>
+                    </div>
+                    <div class="message" id="searchMessage"></div>
+                </div>
+
+                <div id="busListSection" style="display: none;">
+                    <h2 class="page-title">Available Buses</h2>
+                    <div id="busList"></div>
+                    <div class="navigation-buttons">
+                        <button class="btn btn-secondary" id="backToSearchBtn">← Back to Search</button>
+                        <button class="btn btn-primary" id="selectSeatsBtn" disabled>Select Seats →</button>
+                    </div>
+                </div>
+
+                <div id="seatSelectionSection" style="display: none;">
+                    <h2 class="page-title">Choose Your Seats</h2>
+                    
+                    <div class="seat-legend">
+                        <span>⬜ Available</span>
+                        <span class="selected-legend">🔴 Selected</span>
+                        <span class="booked-legend">⬛ Booked</span>
+                    </div>
+
+                    <div class="seat-map" id="seatMap"></div>
+
+                    <div class="seat-summary">
+                        <p class="selected-seats-text">
+                            Selected Seats: <span id="selectedSeats">None</span>
+                        </p>
+                        <p class="total-price-text">
+                            Total: ₹<span id="totalPrice">0</span>
+                        </p>
+                    </div>
+
+                    <div class="navigation-buttons">
+                        <button class="btn btn-secondary" id="backToBusesBtn">← Back to Buses</button>
+                        <button class="btn btn-primary" id="proceedToBookBtn" disabled>Proceed to Book →</button>
+                    </div>
+                </div>
+
+                <div id="confirmationSection" style="display: none;">
+                    <div class="confirmation-container">
+                        <div class="success-icon">✓</div>
+                        <h2 class="confirmation-title">Booking Confirmed!</h2>
+                        <p class="confirmation-subtitle">
+                            Your ticket has been booked successfully. Ticket ID: <strong id="confirmedTicketId"></strong>
+                        </p>
+                        
+                        <div class="booking-summary" id="finalSummary"></div>
+
+                        <div class="confirmation-buttons">
+                            <button class="btn btn-primary" id="downloadBtn">📱 Download Ticket</button>
+                            <button class="btn btn-secondary" id="newBookingBtn">🏠 New Booking</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            © 2025 MJ Bus Services. All rights reserved. | Safe & Reliable Travel
+        </footer>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-spinner"></div>
+        <p>Loading...</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
